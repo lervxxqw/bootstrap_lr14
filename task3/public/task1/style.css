@@ -1,0 +1,50 @@
+.col {
+    border: #C5C9CD 1px solid;
+    padding-bottom: 40px;
+}
+
+@media screen and (min-width: 1200px) {
+    .text-danger-xl {
+        color: #F90000
+    }
+
+    .fw-bold-xl {
+        font-weight: bold;
+    }
+
+    .bg-yellow-xl {
+        background-color: #F5D799
+    }
+    .text-blue-xl{
+        color:#000CF7
+    }
+}
+@media screen and (min-width: 992px)and (max-width: 1199px) {
+    .bg-pink-lg {
+        background-color: #FFC0CB
+    }
+    .fw-sami-bold-lg{
+        font-weight: 500;
+    }
+}
+@media screen and (min-width: 768px)and (max-width: 991px){
+    .bg-violet-md {
+        background-color: #F2B0FA
+    }
+    .fs-1-md{
+        font-size: 24px
+    }
+}
+@media screen and (max-width: 767px) {
+    .text-dark-green-sm {
+        color: #007000
+    }
+    .col{
+        padding-bottom: 20px;
+    }
+}
+/*
+#007000
+pink #FFC0CB
+
+*/

@@ -1,0 +1,14 @@
+.col{
+    padding: 40px 0;
+    text-align: center;
+}
+    .bg-blue{
+        background-color: #4F81BE
+    }
+    .bg-gold {
+        background-color: #FFC001
+    }
+    .bg-dark-red{
+        background-color: #C10001
+    }
+
